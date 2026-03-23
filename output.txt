@@ -1,0 +1,29 @@
+Total tokens: 640
+Vocabulary: 65 words (min_count=3, total tokens=640)
+Tokens after subsampling: 153
+Generating skip-gram pairs …
+Training pairs: 870
+Training complete. 4,349 updates in 0.5s
+
+=== Nearest neighbours ===
+  king         → woman(0.378), in(0.374), birds(0.352), the(0.347), queen(0.323), east(0.313), embeddings(0.298)
+  woman        → the(0.728), in(0.722), man(0.711), queen(0.707), flower(0.681), west(0.664), sun(0.664)
+  france       → king(0.222), barked(0.173), love(0.165), sun(0.159), rose(0.157), at(0.156), berlin(0.143)
+  love         → capture(0.382), of(0.373), meaning(0.370), embeddings(0.363), is(0.362), in(0.346), sun(0.342)
+  dog          → man(0.445), embeddings(0.439), i(0.435), east(0.425), the(0.423), word(0.421), football(0.420)
+  sun          → to(0.692), man(0.682), queen(0.679), woman(0.664), in(0.661), meaning(0.657), football(0.632)
+
+=== Analogy: king − man + woman = ? ===
+  king − man + woman:
+    in (0.301)
+    queen (0.291)
+    learning (0.266)
+    minus (0.248)
+    flower (0.244)
+  france − paris + berlin:
+    king (0.202)
+    representations (0.162)
+    machine (0.161)
+    swim (0.158)
+    flower (0.152)
+Saved → word2vec.pkl
