@@ -26,23 +26,28 @@ def fetch_text8(path: str = "text8.txt") -> str:
 
 
 def tiny_corpus() -> str:
-    # tiny corpus for quick testing and debugging
-    return (
-        "the king loves the queen the queen loves the king "
-        "the man loves the woman the woman loves the man "
-        "the king is a man the queen is a woman "
-        "paris is to france as berlin is to germany "
-        "the dog barked at the cat the cat ran from the dog "
-        "a rose is a flower a daisy is a flower "
-        "the sun rises in the east the sun sets in the west "
-        "the moon orbits the earth the earth orbits the sun "
-        "fish swim in the sea birds fly in the sky "
-        "the boy plays football the girl plays tennis "
-        "i love machine learning natural language processing is great "
-        "neural networks learn representations of words "
-        "word embeddings capture semantic meaning "
-        "king minus man plus woman equals queen "
-    ) * 200   # repeat so there are enough co-occurrences
+    sentences = [
+        "the king loves the queen", "the queen loves the king",
+        "the man loves the woman", "the woman loves the man",
+        "the king is a man", "the queen is a woman",
+        "paris is to france as berlin is to germany",
+        "the dog barked at the cat", "the cat ran from the dog",
+        "a rose is a flower", "a daisy is a flower",
+        "the sun rises in the east", "the sun sets in the west",
+        "the moon orbits the earth", "the earth orbits the sun",
+        "fish swim in the sea", "birds fly in the sky",
+        "the boy plays football", "the girl plays tennis",
+        "i love machine learning", "natural language processing is great",
+        "neural networks learn representations of words",
+        "word embeddings capture semantic meaning",
+        "king minus man plus woman equals queen"
+    ]
+    
+    full_list = sentences * 5
+    
+    random.shuffle(full_list)
+    
+    return " ".join(full_list)
 
 def generate_skipgram_pairs(
     indices: List[int],
